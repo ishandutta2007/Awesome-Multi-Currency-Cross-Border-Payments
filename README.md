@@ -42,9 +42,9 @@ The **global cross-border payments market** is estimated at **$190+ trillion in 
 
 ## 💻 Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending) — badges link to stargazers page*
+*Sorted by GitHub_Stars (descending) — badges link to stargazers page*
 
-| Project | Stars | Description |
+| Project | GitHub_Stars | Description |
 |---------|-------|-------------|
 | **[Hyperswitch](https://github.com/juspay/hyperswitch)** [![GitHub Repo stars](https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white)](https://github.com/juspay/hyperswitch/stargazers) | ~12.5k | Apache 2.0 open-source composable payments switch written in Rust supporting intelligent multi-PSP routing, cross-border connectors, and automated reconciliation. |
 | **[Mojaloop](https://github.com/mojaloop)** [![GitHub Repo stars](https://img.shields.io/github/stars/mojaloop/mojaloop?style=social&color=white)](https://github.com/mojaloop/mojaloop/stargazers) | ~2.1k | Linux Foundation open-source real-time clearing and settlement switch engineered for interoperable cross-border and multi-currency instant payment networks. |
@@ -64,7 +64,7 @@ The **global cross-border payments market** is estimated at **$190+ trillion in 
 
 ### 🔧 Additional Strong Open-Source Options
 
-| Project | Stars | Description |
+| Project | GitHub_Stars | Description |
 |---------|-------|-------------|
 | **[iso20022.js](https://github.com/iso20022/iso20022.js)** [![GitHub Repo stars](https://img.shields.io/github/stars/iso20022/iso20022.js?style=social&color=white)](https://github.com/iso20022/iso20022.js/stargazers) | ~580 | TypeScript library for generating ACH, SEPA, FedNow, SWIFT, and RTP payment initiations and parsing bank statements in production workflows. |
 | **[prowide-iso20022](https://github.com/prowide/prowide-iso20022)** [![GitHub Repo stars](https://img.shields.io/github/stars/prowide/prowide-iso20022?style=social&color=white)](https://github.com/prowide/prowide-iso20022/stargazers) | ~420 | Comprehensive Java business model and parser for ISO 20022 MX and SWIFT cross-border payment messages (`pacs`, `camt`, `pain`). |
