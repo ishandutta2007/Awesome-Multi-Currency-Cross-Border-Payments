@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <!-- Gradient backgrounds -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#1e293b;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0f172a;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="titleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#22d3ee;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#a855f7;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f472b6;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="subtitleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#94a3b8;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#64748b;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Animated gradient for flowing particles -->
+    <radialGradient id="particleGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#22d3ee;stop-opacity:0.8" />
+      <stop offset="70%" style="stop-color:#a855f7;stop-opacity:0.3" />
+      <stop offset="100%" style="stop-color:#0f172a;stop-opacity:0" />
+    </radialGradient>
+    
+    <!-- Currency symbol flow animation -->
+    <linearGradient id="flowGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#22d3ee;stop-opacity:0" />
+      <stop offset="50%" style="stop-color:#22d3ee;stop-opacity:0.6" />
+      <stop offset="100%" style="stop-color:#22d3ee;stop-opacity:0" />
+    </linearGradient>
+    
+    <!-- Grid pattern -->
+    <pattern id="gridPattern" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="0.5"/>
+    </pattern>
+    
+    <!-- Mask for text to keep it foreground -->
+    <mask id="textMask">
+      <rect width="1200" height="300" fill="white"/>
+    </mask>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="300" fill="url(#bgGradient)"/>
+  <rect width="1200" height="300" fill="url(#gridPattern)"/>
+  
+  <!-- Animated floating particles/orbs -->
+  <g opacity="0.4">
+    <!-- Particle 1 -->
+    <circle cx="100" cy="80" r="60" fill="url(#particleGlow)">
+      <animate attributeName="cx" values="100;140;100" dur="8s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+      <animate attributeName="cy" values="80;60;80" dur="10s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+      <animate attributeName="r" values="60;80;60" dur="6s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+      <animate attributeName="opacity" values="0.3;0.5;0.3" dur="7s" repeatCount="indefinite"/>
+    </circle>
+    
+    <!-- Particle 2 -->
+    <circle cx="400" cy="200" r="80" fill="url(#particleGlow)">
+      <animate attributeName="cx" values="400;360;400" dur="9s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+      <animate attributeName="cy" values="200;230;200" dur="11s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+      <animate attributeName="r" values="80;100;80" dur="7s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+      <animate attributeName="opacity" values="0.2;0.4;0.2" dur="8s" repeatCount="indefinite"/>
+    </circle>
+    
+    <!-- Particle 3 -->
+    <circle cx="800" cy="100" r="70" fill="url(#particleGlow)">
+      <animate attributeName="cx" values="800;840;800" dur="10s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+      <animate attributeName="cy" values="100;70;100" dur="8s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+      <animate attributeName="r" values="70;90;70" dur="9s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+      <animate attributeName="opacity" values="0.25;0.45;0.25" dur="6s" repeatCount="indefinite"/>
+    </circle>
+    
+    <!-- Particle 4 -->
+    <circle cx="1100" cy="220" r="50" fill="url(#particleGlow)">
+      <animate attributeName="cx" values="1100;1060;1100" dur="7s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+      <animate attributeName="cy" values="220;250;220" dur="9s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+      <animate attributeName="r" values="50;70;50" dur="8s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+      <animate attributeName="opacity" values="0.2;0.4;0.2" dur="10s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  
+  <!-- Animated currency symbol flow lines -->
+  <g opacity="0.15" mask="url(#textMask)">
+    <g>
+      <text x="-100" y="100" font-family="Georgia, serif" font-size="48" font-weight="bold" fill="url(#flowGradient)">$ € £ ¥ ₹ ₩</text>
+      <animateTransform attributeName="transform" type="translate" values="0 0;1200 0;2400 0" dur="20s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <text x="-100" y="200" font-family="Georgia, serif" font-size="36" font-weight="bold" fill="url(#flowGradient)">$ € £ ¥ ₹ ₩</text>
+      <animateTransform attributeName="transform" type="translate" values="300 0;1500 0;2700 0" dur="25s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <text x="-100" y="50" font-family="Georgia, serif" font-size="24" font-weight="bold" fill="url(#flowGradient)">$ € £ ¥ ₹ ₩</text>
+      <animateTransform attributeName="transform" type="translate" values="600 0;1800 0;3000 0" dur="30s" repeatCount="indefinite"/>
+    </g>
+  </g>
+  
+  <!-- Decorative network lines (subtle) -->
+  <g stroke="#22d3ee" stroke-width="0.5" opacity="0.1" stroke-dasharray="5,10">
+    <line x1="0" y1="150" x2="1200" y2="150">
+      <animate attributeName="stroke-dashoffset" values="0;30" dur="4s" repeatCount="indefinite"/>
+    </line>
+    <line x1="0" y1="100" x2="1200" y2="200">
+      <animate attributeName="stroke-dashoffset" values="0;30" dur="5s" repeatCount="indefinite"/>
+    </line>
+    <line x1="0" y1="200" x2="1200" y2="100">
+      <animate attributeName="stroke-dashoffset" values="0;30" dur="6s" repeatCount="indefinite"/>
+    </line>
+  </g>
+  
+  <!-- Foreground content - Title and Subtitle (always on top) -->
+  <g font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif">
+    <!-- Main Title -->
+    <text x="600" y="130" text-anchor="middle" font-size="48" font-weight="800" fill="url(#titleGradient)" letter-spacing="-0.02em" paint-order="stroke fill">
+      Awesome Multi-Currency Cross-Border Payments
+    </text>
+    
+    <!-- Subtitle -->
+    <text x="600" y="185" text-anchor="middle" font-size="18" font-weight="400" fill="url(#subtitleGradient)" letter-spacing="0.01em">
+      Curated SaaS Platforms & Open-Source Projects for Global Payment Orchestration
+    </text>
+    
+    <!-- Badge row -->
+    <g transform="translate(600, 230)">
+      <!-- Awesome badge -->
+      <g transform="translate(-180, 0)">
+        <rect x="-55" y="-14" width="110" height="28" rx="14" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+        <text x="0" y="4" text-anchor="middle" font-size="11" font-weight="600" fill="#22d3ee">✦ Awesome List</text>
+      </g>
+      
+      <!-- Open Source badge -->
+      <g transform="translate(0, 0)">
+        <rect x="-65" y="-14" width="130" height="28" rx="14" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+        <text x="0" y="4" text-anchor="middle" font-size="11" font-weight="600" fill="#a855f7">⚡ Open Source</text>
+      </g>
+      
+      <!-- Global badge -->
+      <g transform="translate(180, 0)">
+        <rect x="-50" y="-14" width="100" height="28" rx="14" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+        <text x="0" y="4" text-anchor="middle" font-size="11" font-weight="600" fill="#f472b6">🌍 150+ Countries</text>
+      </g>
+    </g>
+  </g>
+  
+  <!-- Subtle corner accents -->
+  <g stroke="#22d3ee" stroke-width="2" fill="none" opacity="0.3">
+    <path d="M 40 40 h 60 M 40 40 v 60"/>
+    <path d="M 1160 40 h -60 M 1160 40 v 60"/>
+    <path d="M 40 260 h 60 M 40 260 v -60"/>
+    <path d="M 1160 260 h -60 M 1160 260 v -60"/>
+  </g>
+</svg>
