@@ -120,7 +120,7 @@
     
     <!-- Subtitle -->
     <text x="600" y="185" text-anchor="middle" font-size="18" font-weight="400" fill="url(#subtitleGradient)" letter-spacing="0.01em">
-      Curated SaaS Platforms & Open-Source Projects for Global Payment Orchestration
+      Curated SaaS Platforms &amp; Open-Source Projects for Global Payment Orchestration
     </text>
     
     <!-- Badge row -->
